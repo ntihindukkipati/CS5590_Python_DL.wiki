@@ -12,12 +12,15 @@
  
 
 
+![Screenshot (425)](https://user-images.githubusercontent.com/54405951/75578798-27bc4e80-5a2a-11ea-9921-854116b5150e.png)
+![Screenshot (428)](https://user-images.githubusercontent.com/54405951/75578810-2ee35c80-5a2a-11ea-9fe2-554b3e0fd738.png)
 
  
 
 2. Bonus points Apply K-means algorithm on the PCA result and report your observation if the score improved or not? <br>
 
- 
+ ![Screenshot (427)](https://user-images.githubusercontent.com/54405951/75578820-330f7a00-5a2a-11ea-8780-87cb06cdaf4d.png)
+
 
 BY<br>
 DUKKIPATI SRI SAI NITHIN CHOWDARY<br>
