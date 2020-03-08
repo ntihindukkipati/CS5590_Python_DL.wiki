@@ -23,7 +23,7 @@ c. Put argument stop_words='english'and see how accuracy changes<br>
 ![Screenshot (472)](https://user-images.githubusercontent.com/54405951/76155283-8e3b0f80-60af-11ea-8f53-11695038219f.png)
 ![Screenshot (473)](https://user-images.githubusercontent.com/54405951/76155284-91ce9680-60af-11ea-8e0d-93ce874bcd47.png)
 <br>
-BY<br>
+<b>BY</b><br>
 <b>DUKKIPATI SRI SAI NITHIN CHOWDARY</b> 
 <br>
 <b>CLASS ID: 4</b>
