@@ -24,6 +24,6 @@ c. Put argument stop_words='english'and see how accuracy changes<br>
 ![Screenshot (473)](https://user-images.githubusercontent.com/54405951/76155284-91ce9680-60af-11ea-8e0d-93ce874bcd47.png)
 <br>
 BY<br>
-**DUKKIPATI SRI SAI NITHIN CHOWDARY** 
+<b>DUKKIPATI SRI SAI NITHIN CHOWDARY</b> 
 <br>
-**CLASS ID: 4** 
+<b>CLASS ID: 4</b>
