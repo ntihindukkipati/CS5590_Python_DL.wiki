@@ -85,13 +85,17 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
      &nbsp;c. Used fillna to d=fill all the null values with mean data(adding noise)<br>
      &nbsp;d. Used spilt function for splitting the data into test and training data<br>
       
- 
+ ![Screenshot (507)](https://user-images.githubusercontent.com/54405951/76352869-c2941300-62dd-11ea-9948-ac0b5dca762c.png)
+![Screenshot (508)](https://user-images.githubusercontent.com/54405951/76352871-c32ca980-62dd-11ea-858b-44d2d2a999f3.png)
+
 
 <b>5b.</b><br>
      &nbsp;e.  Called the class svm, gaussianNb, KNeihborsClassifier.<br> 
     &nbsp; f. Fitted the model with training data<br>
      &nbsp;g.  Predicted the accuracy with score function with test data
 <br>
+![Screenshot (509)](https://user-images.githubusercontent.com/54405951/76352873-c32ca980-62dd-11ea-8ea9-b9b5f818bf65.png)
+
 <b>We got more accuracy with KNN where k=3</b>
  <br>
 
@@ -106,6 +110,9 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
    &nbsp;g. Used KMeans clustering function to get best k value<br>
  
  
+![Screenshot (510)](https://user-images.githubusercontent.com/54405951/76352874-c32ca980-62dd-11ea-96b3-f3dcfc642e27.png)
+![Screenshot (511)](https://user-images.githubusercontent.com/54405951/76352875-c3c54000-62dd-11ea-9038-082b9cad2df6.png)
+![Screenshot (512)](https://user-images.githubusercontent.com/54405951/76352877-c3c54000-62dd-11ea-9b6a-a6bb31101577.png)
 
 
  
@@ -117,6 +124,7 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
  
 
 
+![Screenshot (513)](https://user-images.githubusercontent.com/54405951/76352878-c3c54000-62dd-11ea-9fbb-8e0814a31fd4.png)
 
 
 <b>7Ans.<br>
@@ -126,20 +134,26 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
 	&nbsp;c. Used word_tokenize function for tokenizing each word<br>
 	&nbsp;d. Used lemmatize function to apply lemmatization on each word<br>
  
- 
+ ![Screenshot (514)](https://user-images.githubusercontent.com/54405951/76352880-c45dd680-62dd-11ea-840f-718ed69c14ec.png)
+![Screenshot (515)](https://user-images.githubusercontent.com/54405951/76352881-c45dd680-62dd-11ea-81be-543d543480e4.png)
+
 
 
 <b>7c.</b><br>
          &nbsp;e. Used ngram fuction for n=3 to get all trigrams<br>
 	&nbsp;f. Used FreqDist() class to find the all trigrams frequency<br>
- 
+ ![Screenshot (516)](https://user-images.githubusercontent.com/54405951/76352882-c45dd680-62dd-11ea-9eda-67978bc05c0e.png)
+
 <b>7d.</b><br>
         &nbsp;g. Used most_common(10) function for extracting the top 10 trigrams based on their   frequency 
  <br>
+![Screenshot (517)](https://user-images.githubusercontent.com/54405951/76352884-c45dd680-62dd-11ea-8f9c-fafdecdce6bf.png)
+
 <b>7e,f,g,h .</b><br>
 	&nbsp;h. Used sent_tokenize to get each sentence<br>
 	&nbsp;i. Iterated  sentence with trigrams  to get sentence with most trigrams with most frequency<br>
 
+![Screenshot (518)](https://user-images.githubusercontent.com/54405951/76352864-c1fb7c80-62dd-11ea-845d-242f2472abd8.png)
 
 
  
@@ -154,6 +168,10 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
 	&nbsp;f. Used fillna to fill all null values with mean value(adding noise)<br>
 	&nbsp;g. Fitted the model again with cleaned data<br>
 	&nbsp;h. calculated the RMSE and R^2 score (After cleaning data)<br>
+![Screenshot (519)](https://user-images.githubusercontent.com/54405951/76352865-c2941300-62dd-11ea-8e5d-f5a7a0f33e05.png)
+![Screenshot (520)](https://user-images.githubusercontent.com/54405951/76352866-c2941300-62dd-11ea-8c8a-6c7aaadfaf50.png)
+![Screenshot (521)](https://user-images.githubusercontent.com/54405951/76352868-c2941300-62dd-11ea-91e8-1193db0a9576.png)
+
 <b>Note:<br>
 Before cleaning the data</b><br> 
 RMSE : 0.42<br>
