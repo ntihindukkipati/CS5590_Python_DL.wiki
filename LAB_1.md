@@ -168,5 +168,5 @@ RMSE : 0.42<br>
 6.	Take random data set, clean the data, use kmeans function for iterating through all values and get best k value, plot a graph to find elbow, fit model with best k value, and calculate the silhouette score<br>
 7.	Take the given text file, use the in-build functions to tokenize the data, lemmatize, Find all trigrams using ngrams function where n=3,  freqDest() to get frequency, most_common(10) to get top ten trigrams and sentence tokenize to tokenize each sentence and get sentence with words with more frequency of trigrams.<br>
 8.	Take the random dataset clean the data, remove predicting column from training data set, fit the model, calculate the RMSE, R^2 score, and find the score without cleaning the data.<br>
-## CONCLUSION:<br>
+<b>CONCLUSION:</b><br>
 	All the programs were successfully executed according to the objectives specified and have met the evaluation criteria.<br>
