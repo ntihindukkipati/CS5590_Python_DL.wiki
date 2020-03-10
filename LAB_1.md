@@ -38,6 +38,8 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
 &nbsp;c.	Then using itertools.combinations we will get all the subsets.<br>
 &nbsp;d.	If you apply set on this combinations we can eliminate the duplicates.<br>
 &nbsp;e.	We use a loop to get all the subsets of a given set.<br>
+![1](https://user-images.githubusercontent.com/54405951/76351628-c7f05e00-62db-11ea-9c5a-8b6dc453fd1b.png)
+
  
 <b>2.	Concatenate two dictionaries and sort them based on the values.</b><br>
 &nbsp;a.	First declare and define two dictionaries.<br>
@@ -45,6 +47,7 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
 &nbsp;c.	Sorting the merged dictionary by using sorted method which takes lambda function and sorts based on the value field.<br>
 &nbsp;d.	We use a for loop to print all the key value pairs in sorted order.<br>
  
+![2](https://user-images.githubusercontent.com/54405951/76351627-c7f05e00-62db-11ea-906a-9c67c17a975c.png)
 
 <b>3.	Airline Booking Reservation System</b><br>
 &nbsp;a.	First we have taken a flight class which will take some inputs from user, like source, destination, airlines, class and will generate the flight number. It also has a method that displays the details.<br>
@@ -53,7 +56,11 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
 &nbsp;d.	Baggage class would take the number of check-in bags from the passenger and calculate the baggage fare.<br>
 &nbsp;e.	TicketCost class takes the inputs from all the classes and would calculate the fare of the ticket. A method in TicketCost would display all the ticket details.<br>
  
- 
+![3](https://user-images.githubusercontent.com/54405951/76351626-c7f05e00-62db-11ea-97a1-b892ac6e0ed8.JPG)
+![4](https://user-images.githubusercontent.com/54405951/76351623-c757c780-62db-11ea-919f-9690a067887d.JPG)
+![5](https://user-images.githubusercontent.com/54405951/76351622-c757c780-62db-11ea-9969-56dd82bdcd97.JPG)
+ ![6](https://user-images.githubusercontent.com/54405951/76351620-c757c780-62db-11ea-9a0f-1589af66b245.JPG)
+
  
  
 <b>4.	WebScrapping using BeautifulSoup package</b><br>
@@ -63,6 +70,10 @@ In this lab we will go through some basics of python, use BeautifulSoup package 
 &nbsp;d.	We then run a loop to get all the course names and course descriptions.<br>
 &nbsp;e.	We then get the text only without the tags using the text option.<br>
 &nbsp;f.	Finally we display the result. <br>
+![7](https://user-images.githubusercontent.com/54405951/76351632-c888f480-62db-11ea-94aa-56708c85e90a.png)
+
+![8](https://user-images.githubusercontent.com/54405951/76351630-c888f480-62db-11ea-8112-257e57bb3cbc.JPG)
+![9](https://user-images.githubusercontent.com/54405951/76351629-c888f480-62db-11ea-9787-efb8e2e9db63.JPG)
  
  
  
