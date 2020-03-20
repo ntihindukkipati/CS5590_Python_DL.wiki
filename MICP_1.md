@@ -22,7 +22,9 @@
 ![Screenshot (531)](https://user-images.githubusercontent.com/54405951/77194855-ab5bdf00-6aae-11ea-87f3-c306ef6c4219.png)
  
 
-<b>4.Try new different optimizers and report the accuracy for each one.</b><be>
+<b>4.Try new different optimizers and report the accuracy for each one.</b><br>
+
+<b>USED RMPSEPROP OPTIMIZER</b>
  
  ![Screenshot (530)](https://user-images.githubusercontent.com/54405951/77194854-aac34880-6aae-11ea-9567-68c02ee0c14d.png)
 ![Screenshot (531)](https://user-images.githubusercontent.com/54405951/77194855-ab5bdf00-6aae-11ea-87f3-c306ef6c4219.png)
