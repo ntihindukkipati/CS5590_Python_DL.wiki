@@ -72,11 +72,12 @@ We are building our model in google COLAB so for this we have uploaded the image
 1. we have used glob in-order to retrieve the image data from google drive. (in order to get all images of the same pattern)<br>
 <b>TRAINING DATA</b><br>
   
+![1](https://user-images.githubusercontent.com/54405951/80324439-73a32e00-87f6-11ea-9878-c3b3163f1ebc.PNG)
 
  
 <b>TEST DATA</b><br>
+![2](https://user-images.githubusercontent.com/54405951/80324440-730a9780-87f6-11ea-98fc-510a5ec5005b.PNG)
 
- 
 
  
 <b>NOTE</b><br>
@@ -95,10 +96,12 @@ We have used cv2.imread to read the image data and we have also converted into 1
 
 <b>STEP 2:</b><br>
 Converted the list into NumPy to convert the matrix form of 1 image to 1 dimension array.<br>
- 
+ ![3](https://user-images.githubusercontent.com/54405951/80324441-743bc480-87f6-11ea-9ff8-69445e5e1dc6.PNG)
+
 <b>STEP 3:</b><br>
 Scaled the training data and test data by dividing each pixel value by 255.0 in order to reduce the complexity and to get better accuracy.<br>
 
+![4](https://user-images.githubusercontent.com/54405951/80324442-743bc480-87f6-11ea-9de8-83a95ad9ea9d.PNG)
  
 
 
@@ -108,6 +111,7 @@ Scaled the training data and test data by dividing each pixel value by 255.0 in 
 
 <b>STEP 5:</b><br>
 Built the model<br>
+![5](https://user-images.githubusercontent.com/54405951/80324444-743bc480-87f6-11ea-89c6-3ea552de8626.PNG)
 
  
 
@@ -121,13 +125,14 @@ We have got an accuracy of 94% and a validation of 69%.  The loss is too high on
 We have saved the model using pickle library.<br>
  
 
+![6](https://user-images.githubusercontent.com/54405951/80324445-743bc480-87f6-11ea-815a-beffc22f893d.PNG)
 
 
 
 
 <b>STEP 7:</b><br>
 We have used flask framework in-order to create an API.<br>
-  
+  ![7](https://user-images.githubusercontent.com/54405951/80324446-743bc480-87f6-11ea-983d-feb455d93d33.PNG)
 
 
 
@@ -139,7 +144,9 @@ We have used flask framework in-order to create an API.<br>
 
 
 
-In-order to predict we need to convert the image format to feed into our model. So, for that we have used the same pre-processing technique in-order to convert received image.  <br>
+
+In-order to predict we need to convert the image format to feed into our model. So, for that, we have used the same pre-processing technique in-order to convert the received images.  <br>
+![8](https://user-images.githubusercontent.com/54405951/80324447-74d45b00-87f6-11ea-877f-6e5b8c87dcf4.PNG)
 
  
 <b>STEP 8:</b><br>
@@ -150,6 +157,7 @@ We have deployed this into HEROKU CLOUD in-order to make it a rest service so th
 https://calm-peak-20297.herokuapp.com/  <br>
 <b>POST REQUEST:</b><br>
 https://calm-peak-20297.herokuapp.com/handle_form<br>
+![9](https://user-images.githubusercontent.com/54405951/80324448-74d45b00-87f6-11ea-852e-607c5c0fa84a.PNG)
 
  
 
@@ -157,16 +165,18 @@ https://calm-peak-20297.herokuapp.com/handle_form<br>
 1. While deploying into Heroku we have a slug size issue because of the TensorFlow library. We have only free space of 500MB and only TensorFlow was taking 540MB and my model size was around 90MB. In order to solve this, we have used .slugignore file which will ignore the unwanted libraries and stop installing them but in our case, it didn’t work because the TensorFlow Complier size was itself 540MB. Finally, we have tried with the TensorFlow version 1.13 version which has less compiler size and it did solve our problem.<br>
 
 <b>MISTAKES THAT WE HAVE LEARNED:</b><br>
-1. Shuffle the data before feeding into model. In the first version, we haven’t shuffle the data which has made our model biased.<br>
+1. Shuffle the data before feeding into the model. In the first version, we haven’t shuffle the data which has made our model biased.<br>
 2. We were not fully aware of the convolutional neural network.<br>
 <h3>VERSION 2:</h3>
 
 <b>STEP 1:</b><br>
 Importing the libraries and importing the images from the google drive<br>
 
+![10](https://user-images.githubusercontent.com/54405951/80324449-74d45b00-87f6-11ea-969a-9d543e7cafe9.PNG)
+![11](https://user-images.githubusercontent.com/54405951/80324450-74d45b00-87f6-11ea-9fa7-a7cb0ddbd99e.PNG)
  
 
-READING THE TEST DATA TRAIN DATA INTO LIST<br>
+
 
  
 
@@ -175,19 +185,22 @@ READING THE TEST DATA TRAIN DATA INTO LIST<br>
 <b>STEP 2:</b><br>
 Shuffling the data in order to conflict bias in our model. And we have pushed the list data into nd.array to feed into our model<br>
 
- 
+ ![12](https://user-images.githubusercontent.com/54405951/80324451-756cf180-87f6-11ea-852d-912d47fc751a.PNG)
+
 
  
 We have reshaped the image size to 50,50,3. We reduced the size in order to avoid a crash while running epochs.
 <br>
 <b>STEP 3:</b><br>
 Covert the labels to categorical values and scale the images by dividing each pixel by 255.<br>
+![13](https://user-images.githubusercontent.com/54405951/80324452-756cf180-87f6-11ea-92e6-bff4f419e6fb.PNG)
 
  
 
 <b>STEP 4:</b><br>
 BUILD THE MODEL<br>
 
+![14](https://user-images.githubusercontent.com/54405951/80324453-756cf180-87f6-11ea-867a-786ea30aea2e.PNG)
 
  
 
@@ -196,12 +209,14 @@ BUILD THE MODEL<br>
 <b>STEP 5:</b><br>
 Used the call back function to reduce overfitting in the model. Here we are observing the for 5 epochs whether my validation loss in decreasing (1e-1=0.001).<br>
 
- 
+ ![15](https://user-images.githubusercontent.com/54405951/80324454-756cf180-87f6-11ea-95f7-1bbbcd86c85b.PNG)
+
 
 <b>STEP 6:</b><br>
  We have got an accuracy of 74% and val_acc of 62% and loss is too high which is leading in the wrong prediction.<br>
 
- 
+ ![16](https://user-images.githubusercontent.com/54405951/80324455-756cf180-87f6-11ea-89c3-7a8434b3cc9a.PNG)
+
 
 We have saved our model using pickle library.<br>
 
@@ -216,10 +231,21 @@ We have saved our model using pickle library.<br>
 <b>STEP 7:</b><br>
 We have used flask frame in order to create web UI
 
- 
+ ![17](https://user-images.githubusercontent.com/54405951/80324456-76058800-87f6-11ea-8350-8835f4643c35.PNG)
+
 
 
 For feeding received image we need to convert that image into feedable format.<br>
+![18](https://user-images.githubusercontent.com/54405951/80324457-76058800-87f6-11ea-926c-54c1576e4352.PNG)
+![19](https://user-images.githubusercontent.com/54405951/80324458-76058800-87f6-11ea-860b-9451422a7cf1.PNG)
+![20](https://user-images.githubusercontent.com/54405951/80324459-76058800-87f6-11ea-8252-ef116d6e21ca.PNG)
+![21](https://user-images.githubusercontent.com/54405951/80324460-769e1e80-87f6-11ea-887d-83a66c4b11e2.PNG)
+![22](https://user-images.githubusercontent.com/54405951/80324462-769e1e80-87f6-11ea-9f29-f7a0506dcfdb.PNG)
+![23](https://user-images.githubusercontent.com/54405951/80324463-769e1e80-87f6-11ea-82e0-2a59512e1214.PNG)
+![24](https://user-images.githubusercontent.com/54405951/80324464-769e1e80-87f6-11ea-9db8-fc413714b666.PNG)
+![25](https://user-images.githubusercontent.com/54405951/80324465-769e1e80-87f6-11ea-84ea-90924e3aa97f.PNG)
+![26](https://user-images.githubusercontent.com/54405951/80324467-7736b500-87f6-11ea-9358-a9dbb1fda93b.PNG)
+
 
  
  
