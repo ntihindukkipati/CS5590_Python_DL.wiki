@@ -248,6 +248,22 @@ For feeding received image we need to convert that image into feedable format.<b
 ![24](https://user-images.githubusercontent.com/54405951/80324464-769e1e80-87f6-11ea-9db8-fc413714b666.PNG)
 ![25](https://user-images.githubusercontent.com/54405951/80324465-769e1e80-87f6-11ea-84ea-90924e3aa97f.PNG)
 ![26](https://user-images.githubusercontent.com/54405951/80324467-7736b500-87f6-11ea-9358-a9dbb1fda93b.PNG)
+![27](https://user-images.githubusercontent.com/54405951/81463865-874d7d80-9182-11ea-9ded-df73a6b8787e.PNG)
+![28](https://user-images.githubusercontent.com/54405951/81463866-874d7d80-9182-11ea-9509-9c943ea5e847.PNG)
+![29](https://user-images.githubusercontent.com/54405951/81463867-874d7d80-9182-11ea-9c28-91144cd8a670.PNG)
+![30](https://user-images.githubusercontent.com/54405951/81463868-87e61400-9182-11ea-9ae4-46f0ecac1f02.PNG)
+![31](https://user-images.githubusercontent.com/54405951/81463869-87e61400-9182-11ea-8964-44950b6c2c5e.PNG)
+![32](https://user-images.githubusercontent.com/54405951/81463870-87e61400-9182-11ea-9273-d2ed495a80be.PNG)
+![33](https://user-images.githubusercontent.com/54405951/81463871-87e61400-9182-11ea-87cb-f6fc78fa0f85.PNG)
+![34](https://user-images.githubusercontent.com/54405951/81463872-887eaa80-9182-11ea-900a-d5aa77e5a9ff.PNG)
+![35](https://user-images.githubusercontent.com/54405951/81463873-887eaa80-9182-11ea-910e-e068b10b867a.PNG)
+![36](https://user-images.githubusercontent.com/54405951/81463874-887eaa80-9182-11ea-8836-6ecf0b6fb6ad.PNG)
+![37](https://user-images.githubusercontent.com/54405951/81463875-887eaa80-9182-11ea-864c-09bb5196f204.PNG)
+![38](https://user-images.githubusercontent.com/54405951/81463876-89174100-9182-11ea-8a93-db72259a5e3f.PNG)
+![39](https://user-images.githubusercontent.com/54405951/81463877-89174100-9182-11ea-8176-d4485e89a234.PNG)
+![40](https://user-images.githubusercontent.com/54405951/81463878-89174100-9182-11ea-8b2d-25940a66313e.PNG)
+![41](https://user-images.githubusercontent.com/54405951/81463879-89174100-9182-11ea-8220-02b99d964c71.PNG)
+
 
 
  
