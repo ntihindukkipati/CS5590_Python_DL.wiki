@@ -32,8 +32,8 @@ In this project, we will be predicting whether there exists pneumonia in the giv
 •	<b>Model:</b> https://github.com/ntihindukkipati/CS5590_Python_DL.git<br>
 •	<b>Angular Site:</b> https://github.com/Nikhitha8563/Python_Pro_UI<br>
 •	<b>Heroku:</b> https://calm-peak-20297.herokuapp.com/handle_form<br>
-•	<b>Model_v3_final</b> : https://github.com/ntihindukkipati/CS5590_Python_DL.git
-•	<b>Heroku: final project</b> https://damp-inlet-85753.herokuapp.com/
+•	<b>Model_v3_final</b> : https://github.com/ntihindukkipati/CS5590_Python_DL.git<br>
+•	<b>Heroku: final project</b> https://damp-inlet-85753.herokuapp.com/<br>
 
 
 <b>Technologies Used:</b><br>
